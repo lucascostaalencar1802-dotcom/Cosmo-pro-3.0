@@ -1,0 +1,31 @@
+# Tempos em segundos
+recargas:
+  resistencia: 60
+  fogo: 10
+  gelo: 15
+  teleporte: 10
+  tamanho: 60
+  vento: 15
+resistencia:
+  duracao: 5
+gelo:
+  paralisia: 3
+  fraqueza: 5
+  dano: 4.0          # 4.0 = 2 corações (antes da armadura)
+tamanho:
+  duracao: 30
+  escala: 2.0
+vento:
+  forca: 1.8
+  protecao-queda: 5
+fogo:
+  potencia-explosao: 1.0
+  incendiar-blocos: false
+morte:
+  devolver-se-nao-pegar: 60   # tempo que o assassino tem para pegar
+mensagens:
+  recarga: "&cAguarde %segundos%s para usar a %joia% novamente."
+  primeira: "&d&l[COSMO] &f%jogador% &7conquistou a %joia% &7pela primeira vez!"
+  roubada: "&d&l[COSMO] &f%jogador% &7tomou a %joia%&7!"
+  inventario-cheio: "&eLibere um espaço no inventário para receber a %joia%."
+  bloqueado: "&cAs Joias do Cosmo não podem ser guardadas nem largadas."

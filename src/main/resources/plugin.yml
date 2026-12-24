@@ -1,0 +1,15 @@
+name: CosmoPro
+version: '2.0'
+main: br.cosmo.pro.CosmoPro
+author: Lucas
+api-version: '26.3'
+description: As 10 Joias do Cosmo
+commands:
+  cosmo:
+    description: Administra as Joias do Cosmo
+    usage: /cosmo <info|donos|dar|transferir|remover|reload>
+    permission: cosmopro.admin
+permissions:
+  cosmopro.admin:
+    description: Acesso ao comando /cosmo
+    default: op
